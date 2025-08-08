@@ -1,0 +1,1017 @@
+body {
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: url('img/fondo.avif') no-repeat center center fixed;
+    background-size: cover;
+    color: #fff;
+}
+
+.header {
+    text-align: center;
+    padding: 20px 10px;
+    background-color: rgba(0, 0, 0, 0.6);
+}
+
+.logo {
+    height: 150px;
+}
+
+
+
+.reserva {
+    color: white;
+    background-color: #a47f2e;
+    padding: 8px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar {
+    background-color: #66000000; /* Tinto */
+    padding: 10px;
+    text-align: center;
+}
+
+.navbar ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar ul li {
+    display: inline;
+    margin: 0 50px;
+}
+
+.navbar ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease; /* 💫 Esto activa la animación */
+    display: inline-block; /* Necesario para que transform funcione bien */
+}
+.navbar ul li a:hover {
+    color: #a47f2e; /* Cambia a dorado al pasar el mouse */
+    transform: scale(1.2); /* Crece un poquito */
+    
+}
+
+.carrusel {
+    display: flex;
+    overflow-x: auto;
+    gap: 10px;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.carrusel img {
+    width: 100%;
+    max-width: 600px;
+    border-radius: 10px;
+}
+
+.info-hotel {
+    background-color: rgba(255, 255, 255, 0);
+    color: rgb(255, 255, 255);
+    text-align: center;
+    padding: 30px;
+}
+
+.info-hotel h2 {
+    color: #ffffff;
+    font-size: 28px;
+}
+
+.mapa-whatsapp {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.6);
+}
+
+.mapa iframe {
+      width: 100%;
+    max-width: 400px;
+    height: 250px;
+    border-radius: 10px;
+}
+
+.whatsapp-icon {
+    width: 50;
+    height: 50px;
+}
+
+.habitacion-img {
+    width: 400px;         /* Ajusta este valor a lo que te guste */
+    height: auto;
+    border-radius: 10px;  /* Opcional: esquinas redondeadas */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Opcional: sombra */
+    margin-top: 10px;
+}
+
+
+.carrusel-container {
+    max-width: 600px;
+    margin: auto;
+    position: relative;
+    overflow: hidden;
+    height: 400px; /* AÑADE ESTA LÍNEA */
+}
+
+.carrusel-slide {
+    display: none;
+    position: absolute;
+    width: 100%;
+    height: 100%; /* AÑADE ESTO */
+}
+
+.carrusel-slide img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.fade {
+    animation-name: fade;
+    animation-duration: 1.5s;
+}
+
+@keyframes fade {
+    from { opacity: .4 }
+    to { opacity: 1 }
+}
+
+.mapa-reserva {
+    display: flex;
+    justify-content: space-between; /* Mueve los elementos a extremos */
+    align-items: center;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.6); /* Fondo oscuro semitransparente */
+    gap: 20px;
+    flex-wrap: wrap; /* Para que en móviles se acomoden en vertical */
+}
+
+.mapa {
+    width: 100%;
+    max-width: 400px;
+}
+
+.contacto {
+    flex: 1;
+    min-width: 300px;
+    color: white;
+    text-align: right;
+}
+
+.contacto p,
+.contacto a {
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.reserva-whatsapp {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: #000; /* Puedes cambiar el color */
+    font-weight: bold;
+    margin-bottom: 10px;
+    transition: transform 0.2s ease-in-out;
+
+}
+
+.whatsapp-icon {
+    width: 50px;
+    height: 50px;
+    vertical-align: middle;
+    
+}
+
+.habitacion {
+    text-align: center;
+    padding: 20px;
+}
+
+
+
+.habitacion ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 10px;
+}
+
+.habitacion ul li {
+    margin: 4px 0;
+}
+
+.habitacion-img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.servicios {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+.servicios span {
+    background-color: #f8f8f800;
+    padding: 8px 15px;
+    border-radius: 8px;
+    font-size: 14px;
+    min-width: 130px;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.textoini-habitaciones{
+
+    justify-content: center;
+    margin: 40px;
+    font-weight: bold;
+    text-align: center;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.descripcion {
+    max-width: 480px;
+    margin: 0 0 20px 30px;  /* margen izquierdo para separarse suavemente del mapa */
+    font-size: 13.5px;       /* un poco más pequeño */
+    line-height: 1.6;
+    text-align: justify;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: bold;
+
+}
+.descripcion-container {
+  flex: 1;
+  min-width: 300px;
+  padding: 0 10px;
+}
+
+.redes-sociales {
+    margin-top: 15px;
+    margin-bottom: 15px;
+    text-align: right;
+}
+
+.redes-sociales p {
+    margin-bottom: 5px;
+    font-size: 16px;
+}
+
+.icono-red {
+    width: 42px;
+    height: 42px;
+    margin-left: 10px;
+    vertical-align: middle;
+    transition: transform 0.2s ease-in-out;
+}
+
+.icono-red:hover {
+    transform: scale(1.2);
+}
+
+.ocampo-presentacion {
+    display: flex;
+    gap: 30px;
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 20px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.ocampo-img img {
+    width: 400px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+.ocampo-texto {
+    max-width: 500px;
+    color: white;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.ocampo-texto h2 {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.ocampo-texto .reserva {
+    display: inline-block;
+    margin-top: 15px;
+    background-color: #a47f2e;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.ocampo-carrusel {
+    padding: 30px;
+    background-color: rgba(0, 0, 0, 0);
+}
+
+.ocampo-descripcion {
+    text-align: center;
+    font-size: 16px;
+    color: white;
+    margin: 30px 20px;
+    background-color: rgba(0, 0, 0, 0);
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.red-icon {
+    width: 40px;
+    margin: 0 10px;
+    vertical-align: middle;
+    transition: transform 0.3s ease;
+}
+
+.red-icon:hover {
+    transform: scale(1.1);
+}
+
+.ocampo-contenedor {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+}
+
+.ocampo-carrusel,
+.ocampo-texto {
+    flex: 1;
+    min-width: 300px;
+}
+
+.ocampo-carrusel img {
+    max-width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.ocampo-texto {
+    text-align: justify; /* ✅ JUSTIFICAR TEXTO */
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #ffffff;
+}
+
+.ocampo-texto h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.ocampo-texto a.reserva {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: #a47f2e;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: transform 0.2s ease;
+    align-self: center;     /* ✅ Centra en flexbox si aplica */
+    text-align: center;     /* ✅ Centra el texto dentro del botón */
+}
+
+
+.ocampo-texto a.reserva:hover {
+    transform: scale(1.05);
+}
+
+.contacto22 {
+    flex: 1;
+    min-width: 300px;
+    color: white;
+    text-align: center;
+    font-weight: bold;
+}
+
+.seccion-servicios {
+    padding: 40px 20px;
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    text-align: center;
+}
+
+.intro-servicios {
+    max-width: 700px;
+    margin: 0 auto 30px;
+    font-size: 17px;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+.grid-servicios {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    justify-content: center;
+    align-items: start;
+    margin-top: 20px;
+}
+
+.tarjeta-servicio {
+    background-color: rgba(255, 255, 255, 0.05);
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease;
+}
+
+.tarjeta-servicio:hover {
+    transform: translateY(-5px);
+}
+
+.icono-servicio {
+    width: 40px;
+    margin-bottom: 5px;
+}
+
+
+.imagen-habitacion {
+    position: relative;
+    width: 100%;
+    max-width: 400px;
+    height: 240px; /* Altura fija para todas */
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.imagen-habitacion img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    border-radius: 10px;
+}
+
+
+/* Habitación */
+.habitacion {
+    max-width: 420px;
+    text-align: center;
+    position: relative;
+    background-color: transparent;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 20px;
+    height: 360px;
+}
+
+/* Imagen grande */
+.imagen-habitacion {
+    position: relative;
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.imagen-habitacion img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* Precio */
+.precio-box {
+    position: absolute;
+    bottom: 15px;
+    left: 15px;
+    background-color: rgba(102, 0, 0, 0.85);
+    color: white;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* Título */
+.habitacion h3 {
+    margin-top: 15px;
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+}
+
+/* Responsive para móvil */
+@media (max-width: 768px) {
+    .contenedores {
+        grid-template-columns: 1fr;
+    }
+}
+
+.index-presentacion {
+    display: flex;
+    gap: 30px;
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 40px 20px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.index-carrusel {
+    max-width: 500px;
+    flex: 1;
+}
+
+.index-carrusel img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.index-texto {
+    flex: 1;
+    max-width: 20px;
+    color: white;
+    font-size: 16px;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+.index-texto h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.index-texto .reserva {
+    display: inline-block;
+    margin-top: 15px;
+    background-color: #a47f2e;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Responsive para móviles */
+@media (max-width: 768px) {
+    .index-presentacion {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .index-texto {
+        text-align: center;
+    }
+}
+
+
+.logoCO{
+    height: 250px;
+    
+}
+
+.eventos-casa-ocampo {
+  padding: 40px 20px;
+  background-color: rgba(0, 0, 0, 0);
+  color: white;
+  text-align: center;
+}
+
+.titulo-eventos {
+  font-size: 32px;
+  margin-bottom: 30px;
+  color: #fff;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.8);
+}
+
+.grid-eventos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* Siempre 3 columnas */
+  gap: 25px;
+  justify-content: center;
+}
+
+/* En pantallas medianas (tablets), 2 por fila */
+@media (max-width: 992px) {
+  .grid-eventos {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* En celulares, solo 1 por fila */
+@media (max-width: 600px) {
+  .grid-eventos {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+.tarjeta-evento {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+  height: 270px;
+}
+
+.tarjeta-evento img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.tarjeta-evento:hover img {
+  transform: scale(1.1);
+}
+
+.titulo-fijo {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 22px;
+  font-weight: bold;
+  color: #ffffff;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.8);
+  z-index: 1;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+
+/* Oculta el título al hacer hover */
+.tarjeta-evento:hover .titulo-fijo {
+  opacity: 0;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.8);
+  color: #fff;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.tarjeta-evento:hover .overlay {
+  opacity: 1;
+}
+
+.overlay h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.overlay p {
+  font-size: 14px;
+  line-height: 1.4;
+  max-height: 100px;
+  overflow-y: auto;
+  padding-right: 5px;
+}
+
+.seccion-habitaciones {
+  padding: 40px 20px;
+  background-color: rgba(0, 0, 0, 0.5);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+}
+
+.habitacion-nueva {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: center;
+  background-color: rgba(255,255,255,0.05);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.habitacion-nueva img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 10px;
+  object-fit: cover;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.habitacion-detalles {
+  flex: 1;
+  min-width: 250px;
+}
+
+.habitacion-detalles h3 {
+  font-size: 24px;
+  margin-bottom: 10px;
+  color: #f9d76b;
+}
+
+.habitacion-detalles ul {
+  list-style: none;
+  padding: 0;
+}
+
+.habitacion-detalles ul li::before {
+  content: "✔ ";
+  color: #a47f2e;
+  margin-right: 5px;
+}
+
+.habitacion-detalles ul li {
+  margin-bottom: 8px;
+  font-size: 15px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .habitacion-nueva {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .habitacion-detalles {
+    text-align: left;
+  }
+}
+
+.imagen-habitacion-rel {
+  position: relative;
+  max-width: 400px;
+  width: 100%;
+}
+
+.seccion-encuesta {
+  background-color: rgba(0, 0, 0, 0.5);
+  text-align: center;
+  padding: 40px 20px;
+  color: white;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.seccion-encuesta h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+  color: #f9d76b;
+}
+
+.seccion-encuesta p {
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.boton-encuesta {
+  display: inline-block;
+  padding: 12px 24px;
+  background-color: #a47f2e;
+  color: white;
+  font-weight: bold;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: transform 0.2s ease;
+}
+
+.boton-encuesta:hover {
+  transform: scale(1.05);
+  background-color: #c69e38;
+}
+
+
+.formulario-encuesta {
+  max-width: 500px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.formulario-encuesta input,
+.formulario-encuesta textarea {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 15px;
+}
+
+.formulario-encuesta button {
+  background-color: #a47f2e;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.formulario-encuesta button:hover {
+  transform: scale(1.05);
+  background-color: #c69e38;
+}
+
+@media (max-width: 768px) {
+  .navbar ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .navbar ul li {
+    display: block;
+    margin: 0; /* Elimina el margen horizontal */
+  }
+
+  .navbar {
+    padding: 10px 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .navbar ul li {
+    margin: 5px 0; /* más espacio vertical */
+    display: block;
+  }
+
+  .navbar {
+    padding: 12px 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .formulario-encuesta {
+    padding: 0 20px;
+  }
+
+  .formulario-encuesta input,
+  .formulario-encuesta textarea,
+  .formulario-encuesta button {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
+
+/* Botón hamburguesa */
+.menu-toggle {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  z-index: 999;
+}
+
+.menu-toggle span {
+  height: 3px;
+  width: 30px;
+  background: white;
+  margin: 5px 0;
+  border-radius: 5px;
+  transition: 0.4s;
+}
+
+/* Activación del botón */
+.menu-toggle.active span:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+.menu-toggle.active span:nth-child(2) {
+  opacity: 0;
+}
+.menu-toggle.active span:nth-child(3) {
+  transform: rotate(-45deg) translate(7px, -6px);
+}
+
+/* Ocultar menú en móvil por defecto */
+@media (max-width: 768px) {
+  .navbar ul {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.85);
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    z-index: 998;
+    padding: 20px 0;
+  }
+
+  .navbar ul.active {
+    display: flex;
+  }
+
+  .menu-toggle {
+    display: flex;
+  }
+
+  .navbar ul li {
+    margin: 15px 0;
+  }
+}
+
+
+
+/* Carrusel para móvil */
+@media (max-width: 768px) {
+  .carrusel-container {
+    max-width: 100%;       /* Que ocupe casi todo el ancho */
+    padding: 0 10px;       /* Padding reducido para que no quede muy pegado */
+    height: 350px;         /* Aumentamos la altura para que se vea más grande */
+  }
+
+  .carrusel-container img {
+    max-height: 350px;     /* Aumentamos altura máxima de la imagen */
+    object-fit: cover;     /* Para que la imagen cubra el área sin deformarse */
+    border-radius: 10px;
+    width: 100%;
+    height: 100%;
+  }
+
+  /* Para que los slides ocupen todo el contenedor */
+  .carrusel-slide {
+    height: 100% !important;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .carrusel-container {
+    border-radius: 10px;
+    overflow: hidden;
+  }
+
+  .carrusel-slide {
+    border-radius: 10px;
+  }
+}
+
+@media (max-width: 768px) {
+  .carrusel-container {
+    border-radius: 10px;
+    overflow: hidden;
+  }
+
+  /* Las imágenes o slides para que respeten el borde redondeado */
+  .carrusel-slide img {
+    border-radius: 10px;
+    display: block;
+  }
+}
+
+@media (max-width: 768px) {
+  .ocampo-texto {
+    text-align: center;     /* Centrar texto */
+    margin-top: 10px;       /* Reducir espacio superior */
+    padding: 0 15px;        /* Padding lateral para que no quede pegado */
+  }
+
+  .ocampo-texto h2 {
+    margin-bottom: 5px;     /* Reducir espacio debajo del título */
+    font-size: 1.8rem;      /* Ajusta tamaño si quieres más grande o pequeño */
+  }
+
+  .ocampo-texto p {
+    margin-bottom: 10px;    /* Ajusta el espacio entre párrafos */
+    font-size: 1rem;        /* Tamaño legible */
+  }
+}

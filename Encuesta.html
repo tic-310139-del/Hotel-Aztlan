@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="description" content="Tu opinión nos importa. Responde nuestra breve encuesta y recibe una amenidad de cortesía en tu próxima estadía en Hotel Aztlán.">  
+
+  <title>Encuesta - Hotel Aztlán</title>
+  <link rel="icon" href="img/ico.ico" type="image/x-icon" />
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="header">
+    <img src="img/logo.png" alt="Logo Hotel Aztlán" class="logo" />
+  </header>
+
+  <div class="menu-toggle" id="menu-toggle">
+  <span></span>
+  <span></span>
+  <span></span>
+</div>
+
+    <!-- Barra de navegación -->
+    <nav class="navbar" id="navbar">
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="servicios.html">Servicios</a></li>
+      <li><a href="habitaciones.html">Habitaciones</a></li>
+      <li><a href="Casa_Ocampo.html">Casa Ocampo</a></li>
+      <li><a href="#contacto">Contáctanos</a></li>
+    </ul>
+  </nav>
+
+  <section class="seccion-encuesta">
+    <h2>Encuesta de Bienvenida</h2>
+    <p>Ayúdanos a mejorar tu experiencia y obtén una amenidad especial.</p>
+
+    <form id="formulario-falso" class="formulario-encuesta">
+      <input type="text" name="nombre" placeholder="Nombre completo" required />
+      <input type="tel" name="telefono" placeholder="Número de teléfono" required />
+      <input type="email" name="correo" placeholder="Correo electrónico" required />
+      <textarea name="comentario" placeholder="¿Tienes algún comentario o sugerencia?" rows="4"></textarea>
+      <button type="submit">Enviar Encuesta</button>
+    </form>
+  </section>
+
+  <script>
+    document.getElementById('formulario-falso').addEventListener('submit', function(e) {
+      e.preventDefault(); // Detiene el envío real
+      window.location.href = 'gracias.html'; // Redirige
+    });
+  </script>
+<script src="boton_H.js"></script>
+  <footer></footer>
+</body>
+</html>

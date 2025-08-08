@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="description" content="Hotel Aztlán en Xalisco, Nayarit. Habitaciones cómodas, atención personalizada y ubicación ideal para negocios o descanso. Reserva ahora.">
+  <link rel="icon" href="img/ico.ico" type="image/x-icon" />
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet" />
+  <style>
+    /* Mejora para que no se vea cuadro blanco en carrusel */
+    .carrusel-slide {
+      opacity: 0;
+      transition: opacity 1s ease-in-out;
+    }
+    .carrusel-slide.fade {
+      opacity: 1;
+    }
+
+    /* Aumentar tamaño del carrusel en celular */
+    @media (max-width: 768px) {
+      .ocampo-carrusel img {
+        height: 250px;
+        width: 100%;
+        object-fit: cover;
+      }
+    }
+
+    /* Asegurar que imágenes no causen layout shift */
+    .ocampo-carrusel img {
+      width: 100%;
+      display: block;
+      background: #000; /* color de fondo si tarda en cargar */
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <img src="img/logo.png" alt="Logo Hotel Aztlán" class="logo" />
+  </header>
+
+  <!-- Menú hamburguesa -->
+  <div class="menu-toggle" id="menu-toggle">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <nav class="navbar" id="navbar">
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="servicios.html">Servicios</a></li>
+      <li><a href="habitaciones.html">Habitaciones</a></li>
+      <li><a href="Casa_Ocampo.html">Casa Ocampo</a></li>
+      <li><a href="#contacto">Contáctanos</a></li>
+    </ul>
+  </nav>
+
+  <!-- Carrusel -->
+  <section class="ocampo-contenedor">
+    <div class="ocampo-carrusel">
+      <div class="carrusel-container">
+        <div class="carrusel-slide fade">
+          <img src="img/carrusel1.webp" alt="Imagen 1" loading="lazy" />
+        </div>
+        <div class="carrusel-slide fade">
+          <img src="img/carrusel2.avif" alt="Imagen 2" loading="lazy" />
+        </div>
+        <div class="carrusel-slide fade">
+          <img src="img/carrusel3.avif" alt="Imagen 3" loading="lazy" />
+        </div>
+      </div>
+    </div>
+
+    <div class="ocampo-texto">
+      <h2>Como estar en casa</h2>
+      <p>
+        Hotel Aztlán es un espacio cómodo, tranquilo y accesible, ubicado en el corazón de Xalisco, Nayarit. Ideal para estancias familiares, de negocios o descanso. Ofrecemos comodidad con un toque local.
+      </p>
+      <p>
+        HOTEL AZTLÁN Boutique Urbano es un Hotel Tradicional de categoría Boutique Urbano que pone a su servicio 21 cómodas habitaciones recién remodeladas con capacidad de hasta 70 personas, todas ellas enmarcadas en la más hermosa vista del Valle del Matatipac y el Cerro de San Juan.
+      </p>
+    </div>
+  </section>
+
+  <!-- Encuesta -->
+  <section class="seccion-encuesta">
+    <h2>¡Queremos conocerte!</h2>
+    <p>Responde una breve encuesta y recibe una amenidad especial de cortesía en tu próxima visita.</p>
+    <a href="encuesta.html" class="boton-encuesta">Responder Encuesta</a>
+  </section>
+
+  <!-- Mapa -->
+  <section class="mapa-reserva" id="contacto">
+    <div class="mapa">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7427.008800557748!2d-104.90184472480313!3d21.448716573222377!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x842731243d378855%3A0xd45eee3a0a8d4cd2!2sHotel%20Aztlan!5e0!3m2!1ses-419!2sus!4v1749198316561!5m2!1ses-419!2sus"
+        width="400"
+        height="300"
+        style="border: 0"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+      ></iframe>
+    </div>
+
+    <div class="descripcion-container">
+      <p class="descripcion">
+        <strong>HOTEL AZTLÁN Boutique Urbano</strong> se encuentra localizado en el municipio de Xalisco Nayarit, zona metropolitana de Tepic hacia donde se ha extendido el crecimiento económico y urbano de la capital nayarita y la mejor localización para salir ágilmente a San Blas, la Laguna de Santa María del Oro y El Corredor Turístico del Sur. <br /><br />
+        Actualmente Xalisco alberga importantes empresas comerciales y agroindustriales, así como puntos de referencia, nos encontramos a solo 15 minutos del Aeropuerto Amado Nervo de Tepic.
+      </p>
+    </div>
+
+    <div class="contacto">
+      <img src="img/whatsapp-dorado.png" alt="WhatsApp" class="whatsapp-icon" />
+      <a href="https://api.whatsapp.com/message/W7K57WU7T5J2I1?autoload=1&app_absent=0" class="reserva">Reserva al WhatsApp</a>
+
+      <div class="redes-sociales">
+        <p><strong>Redes sociales oficiales:</strong></p>
+        <a href="https://www.tiktok.com/@hotelaztlannayari" target="_blank"><img src="img/tiktok.png" alt="TikTok" class="icono-red" /></a>
+        <a href="https://www.instagram.com/hotelaztlannayarit/followers/" target="_blank"><img src="img/instagram.png" alt="Instagram" class="icono-red" /></a>
+        <a href="https://www.facebook.com/HotelAztlanNayarit" target="_blank"><img src="img/facebook.png" alt="Facebook" class="icono-red" /></a>
+        <p><a href="mailto:contacto@hotelaztlan.com">contacto@hotelaztlan.com</a></p>
+      </div>
+    </div>
+  </section>
+
+  <script src="carrusel.js"></script>
+  <script src="boton_H.js"></script>
+</body>
+</html>
+
